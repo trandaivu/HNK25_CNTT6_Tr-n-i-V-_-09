@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family:'Times New Roman', Times, serif ;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+header {
+    background-color: #d32f2f;
+    color: #f5f5f5;
+    text-align: center;
+    position: sticky;
+    padding: 15px 0;
+}
+nav {
+    background-color: #d32f2f;
+    text-align: center;
+}
+
+nav a {
+   margin: 0 12px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+.gioithieu {
+    max-width: 100%;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 20px;
+
+}
+.gioithieu h2 {
+    margin-bottom: 20px;
+    padding-top: 20px;
+    color: #d32f2f;
+    border-bottom: #d32f2f 2px solid;
+}
+
+
+.gioithieu img {
+    width: 600px;
+    height: 420px;
+    display: block;
+    margin: 0 auto 20px auto;
+    
+}
+
+.cption {
+    text-align: center;
+}
+
+.gioithieu p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 0 20px 20px 20px;
+    text-align: justify;
+}
+
+.nguyenlieu {
+    max-width: 100%;
+    margin: 30px auto;
+    background-color: #ffffff;
+    color: #181818;
+    padding: 20px;
+}
+
+.nguyenlieu h2 {
+
+    margin-bottom: 20px;
+    padding-top: 20px;
+    color: #d62f2f;
+    border-bottom: #d32f2f 2px solid;
+}
+
+.nguyenlieu img {
+    width: 600px;
+    height: 400px;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.nguyenlieu table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.nguyenlieu th {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+    background-color: #d32f2f;
+    color: white;
+}
+.nguyenlieu td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.cacbuocnauan {
+    max-width: 100%;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 20px;
+
+}
+
+.cacbuocnauan img {
+    width: 600px;
+    height: 400px;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.cacbuocnauan h2 {
+    margin-bottom: 20px;
+    padding-top: 20px;
+    color: #d32f2f;
+    border-bottom: #d32f2f 2px solid;
+}
+
+.cacbuocnauan ol {
+    margin-left: 20px;
+}
+.cacbuocnauan li {
+    margin-bottom: 10px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.phanhoi {
+    background-color: #f4f1f1;
+    color: #0e0e0e;
+    max-width: 100%;
+    
+}
+.phanhoi h2 {
+    margin-bottom: 10px;
+    color: #d32f2f;
+    border-bottom: #d32f2f 2px solid;
+}
+
+.phanhoi form {
+    margin-top: 10px;
+    background-color: aliceblue;
+}
+.phanhoi p {
+    margin: 0;
+    font-size: 16px;
+}
+.phanhoi a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer {
+    background-color: #333;
+    color: #f5f5f5;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 30px;
+}
+footer p {
+    margin: 0;
+    font-size: 14px;
+    color: white;
+}
+
+footer a {
+    color: #ffeb3a;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
